@@ -1,0 +1,10 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="com.cesur.juegodetronos.MainActivity">
+    <item
+        android:id="@+id/aviso_legal"
+        android:icon="@drawable/baseline_help_24"
+        android:title="Aviso legal"
+        app:showAsAction="ifRoom" />
+</menu>

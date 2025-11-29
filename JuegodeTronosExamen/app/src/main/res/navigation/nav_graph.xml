@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.cesur.juegodetronos.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_listadoFragment"
+            app:destination="@id/listadoFragment"
+            app:launchSingleTop="true"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+    <fragment
+        android:id="@+id/listadoFragment"
+        android:name="com.cesur.juegodetronos.ListadoFragment"
+        android:label="ListadoFragment"
+        tools:layout="@layout/fragment_listado">
+        <action
+            android:id="@+id/action_listadoFragment_to_personaDetalleFragment"
+            app:destination="@id/personaDetalleFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/personaDetalleFragment"
+        android:name="com.cesur.juegodetronos.PersonaDetalleFragment"
+        android:label="PersonaDetalleFragment"
+        tools:layout="@layout/fragment_persona_detalle" />
+</navigation>
